@@ -103,6 +103,8 @@
       (callPackage ./shared/statlocker-companion.nix { })
       freefilesync
       grayjay
+      openssl
+      rockbox-utility
     ];
   };
   imports = [
